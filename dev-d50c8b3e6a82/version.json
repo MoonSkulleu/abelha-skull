@@ -1,0 +1,11 @@
+{
+  "tag_name": "1.2.5.2",
+  "name": "1.2.5 DEV 2",
+  "body": "Build de teste 1.2.5 DEV 2. Instale pelo link escondido — o app atualiza sozinho quando sair versão nova.",
+  "assets": [
+    {
+      "name": "abelha-skull-1.2.5-DEV2.apk",
+      "browser_download_url": "https://moonskulleu.github.io/abelha-skull/dev-d50c8b3e6a82/abelha-skull-1.2.5-DEV2.apk"
+    }
+  ]
+}
